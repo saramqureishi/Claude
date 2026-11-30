@@ -14,6 +14,46 @@
 
 ---
 
+## 0A. LATEST UPDATE (29 Nov 2026). READ THIS FIRST, IT OVERRIDES OLDER SECTIONS
+Repo: github.com/saramqureishi/Claude, branch `add-arm-dell-bupa-cvs`, PR #1. All CVs are in `cvs/`. Roche files are in `networking/`.
+
+**Corrections to older sections below**
+- **R:** Sara says R is strong, with evidence from MSc coursework and R Markdown. CVs now claim R. The "do not claim R" line below is OUT OF DATE.
+- **Class 12 "Maths A":** Maths was a paper, not an A grade. Real marks: 766/1000; Maths 187/300, Physics 101/150, Chemistry 113/150, English 177/200, French 188/200 (Page Junior College, Telangana, March 2018).
+- **Visa exact dates:** Student visa ends **27 Aug 2027**. Course ends **27 Apr 2027**. Taught modules end Jan 2027, then dissertation only. Graduate route is 18 months for applications from 1 Jan 2027 and needs no sponsorship. Sara likes starting it later (around Aug 2027), but the start = grant date, so dates on forms are estimates. Ask Brunel.
+- **Brunel's written advice (26 Nov 2026):** NO full-time work until after the course end date AND ECOMP status on eVision. Not during the dissertation, and early submission usually doesn't help. Until then, 20 h/week max in term time. On the Student visa even after ECOMP: fixed-term only, no permanent full-time job. Form line to use: "Available full time from late April 2027, up to 20 hours a week before that." Full details in `networking/Roche_Correspondence_and_Networking.md`.
+
+**Honesty rules added this session (Sara's own)**
+- **Teqbit Technologies** (her uncle's UAE company): mention only with documents. Allowed wording: Technical Consultant (Contract, project-based), Aug 2023 – Jan 2026. NO continuous-employment claim, NO "40% RAG", NO "Kubernetes security workshops", NO "2-3+ years", NO "client RAG". Left off most CVs by her choice. The facts are unreconciled (Kubernetes demos vs migration bullets). She built the RAG proof-of-concept under that contract, so say "built a proof-of-concept", not "my own", and don't say where unless asked.
+- **Referee Sabir Kapasi (Teqbit CEO):** must not be family. Unconfirmed.
+- **RAG** = "proof of concept" only. **No Kubernetes/DevOps** emphasis. Don't mention right to work in outreach unless asked.
+- **Git:** say "Git" generally. Ofcom CVs had GitHub/branch claims removed. These still contain "version-controlled in GitHub" or "branch-based" and are pending Sara's decision: Arm, AWS_Networking, Defra, EDF, Genpact, PG, Roche CV and the Roche cover letter.
+- **JobBox project:** never on CVs.
+- **Group project title:** "Environmental Data for Public Health Prediction in England: Machine Learning and Explainable AI - MSc Group Project" ("respiratory" stays in the bullet). Verified facts: 260 weeks, split 182/39/39; KNN test R² 0.6499; CNN 0.7588 (7th of 9 group models, best was TFT 0.94); KNN TimeSeries CV R² -0.699; SHAP top features were Winter, Month, SO2. Sara did the cleaning, EDA, KNN, CNN and SHAP. Teammates: R.F. Rayson (feature engineering, RF, TFT), P. Poornima (traffic data, MLP, Transformer), A.A. Ananya (SVM), S.R. Shiek (DT, TCN). The notebooks Sara shared were the cleaned versions. Don't make claims about gap-filling, or whether the traffic data was real or simulated.
+- **Rejected as unsupported:** dbt bronze/silver/gold, "traffic weakest link", "SHAP winter first" style claims.
+- **Skip rules:** security clearance/NSV, "no sponsorship / must already have unrestricted right to work", undergraduate placement years, quant/HFT, banks, DevOps/Kubernetes, SWE-heavy roles.
+- **PA Consulting** bans gen-AI essays, so give structure only. **Defra** allows AI if the content is truthful.
+
+**Dissertation:** AI side of BARMIE (Brunel + Southampton, PLOS ONE 2026). Senior's ToxLLM repo is the reference. Topic not fixed. Say "started work/background reading", don't claim results. See the Roche networking file.
+
+**Other things Sara can say (verified)**
+- MSc research proposal (CS5804): sparse autoencoder features as nonconformity scores for conformal prediction in text classification. Call it a proposal, not her dissertation.
+- Read Goodfire's interpretability work on Alzheimer's detection (Pleiades model, cfDNA fragment length, AUROC 0.78).
+- BlueDot AI Safety course; AI Safety Collab Special Recognition; still in touch with the European AI safety community.
+- Events: AWS "Talk to your data" workshop, Quantum + AI show.
+
+**Live applications and next steps**
+- **Roche AI & Digitalisation PSD:** video submitted, visa reply sent to Márta, waiting. Rebecca Pope InMail drafted. All in `networking/`.
+- **Priorities:** Expedia (apply, then message Sagar Vig), Easyfairs (fix the January full-time availability), Ofcom Data Graduate, P&G, EDF. Ocado submitted.
+- **Outreach:** InMail credits expire soon (Nayur, Sagar, Martin Aylward, Lauren Sager Weinstein).
+- **Generic CV fixes still to do:** self-driven labels, remove "version-controlled in GitHub", new group-project title, QDA "in progress", education details (Brunel University London, expected April 2027, predicted Merit; BTech First Class CGPA 6.73/10).
+- **Defra Data Analysis statement:** remove "filled only short gaps" and "traffic weakest".
+- **Exam prep:** CS5707/CS5807 AI exam. Date not given yet. A study tool was reviewed (it cut off options and fuzzy-set values). CS5807 Q4 solved: 0.333/0.667 and 0.636/0.364.
+
+**How Sara wants help:** fast, short, warm, human, copy-paste ready, no em dashes, no AI buzzwords. Check facts (e.g. her GitHub repos) before claiming anything.
+
+---
+
 ## 1. WHO I AM
 - **Name:** Sara Qureishi
 - **Based:** London, UK (Harrow area)
@@ -41,7 +81,7 @@
 - **Good/applied:** Python (Pandas, NumPy, scikit-learn) intermediate, often AI-assisted; ML, NLP, RAG, generative AI, model evaluation, statistics
 - **Learning / in progress:** Snowflake, dbt, Airflow, Docker, CI/CD. **Studying toward SnowPro Core** (confirmed, can say this).
 - **Cloud/platforms:** AWS (Bedrock, Lambda), Azure, Palantir Foundry (awareness cert only, NOT hands-on)
-- **DO NOT claim:** deep independent software engineering; C++/Java/Scala/TypeScript/React; production ML engineering; Kafka/Spark; R; deep PyTorch/TensorFlow research. Not confident in heavy independent coding or live-coding tests.
+- **DO NOT claim:** deep independent software engineering; C++/Java/Scala/TypeScript/React; production ML engineering; Kafka/Spark; deep PyTorch/TensorFlow research. Not confident in heavy independent coding or live-coding tests.
 
 ## 5. CERTIFICATIONS
 AWS Certified AI Practitioner (Early Adopter Badge) · IBM Data Science Professional Certificate · Microsoft Certified: Azure Fundamentals · Certified Palantir Foundry Aware Professional (awareness only) · Snowflake Hands-On Essentials: Data Warehouse (studying toward SnowPro Core) · SAP Certified Application Associate SAP HANA Cloud Modelling · Predictive Analytics (IIMBx) · Intro to Transformative AI (BlueDot) · Rafay Certified Associate
