@@ -4,9 +4,9 @@
 **Deadline:** Monday 30 Nov 2026, 11:59 PM CET
 **Format:** One-way recording. A question appears, you get a short time to prepare, then you record. Nobody asks follow-ups, so each answer has to stand on its own.
 
-**Your assessment:** 1 section, **3 video questions**, estimated 7 minutes in total. That's roughly 2 minutes per question including reading and prep, so the answer limit is probably 1.5–2 minutes. The platform shows the exact timer before each question.
+**Your assessment:** 1 section, **3 video questions**, **180 seconds (3 min) to answer each**.
 
-**Target:** **60–90 seconds** per answer (roughly 150–200 words spoken). Finishing early is better than being cut off.
+**Target:** **90–120 seconds** per answer. Every answer below is 47–98 seconds at a calm pace, so all fit with room to spare. Don't try to fill the full 3 minutes. Stop when your point lands.
 
 ---
 
