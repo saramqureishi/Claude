@@ -157,15 +157,21 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 
 ## 10. If you joined, what's one thing you'd look to automate?
 
-> "I'd start by asking people, not guessing. But I'd bet on one thing coming up: status reporting.
+*Why this answer: the job ad says the role should "enhance the productivity of our internal tool service and support teams" and fix "recurring operational delays". This answer targets exactly that gap.*
+
+> "The job description gave me a clue: it talks about making PSD's internal tool service and support teams more productive. So that's where I'd look first.
 >
-> In a global team, someone usually spends hours every week chasing updates from different programmes, copying them into a report, and finding out who hasn't replied. It's important work, but it's repetitive.
+> Picture a support team for the tools PD scientists and managers use every day. The same questions arrive again and again: how do I get access, why is this report wrong, where's the template. Each one means someone searching old tickets, guides and SOPs, the standard operating procedures, and the answers are scattered across years of history.
 >
-> An AI agent could pull the updates from where they already live, draft the summary, and flag what's missing. Then the programme lead reviews it, edits it, and sends it. The person stays in control. They just stop doing the copying.
+> I'd build an agentic support assistant. When a request comes in, it reads it, sorts it by type and urgency, searches past tickets and the official guides, and drafts a reply that shows its sources. A support person checks it, edits it and sends it. Nothing goes out without a human.
 >
-> Before building anything, I'd measure how long it takes today. Then I'd build a small version with approved tools, test it with one team, and see whether it actually saves time. Only then would I scale it.
+> That's also a data job, not just an AI job. Old tickets and guides are messy, so the first step is cleaning and organising them so the AI can actually use them. That's the kind of migration work I did at Pythian.
 >
-> That's the approach I'd bring to every idea: small, measurable and safe first."
+> I'd measure how long requests take today, test it with one team, and only scale it if it clearly saves time. If it frees even a few hours a week per person, that's time going back into getting medicines to patients."
+
+**Keywords covered:** internal tool service and support teams, agentic, RAG with sources, Human-in-the-Loop, legacy data made AI-ready, measure before scaling.
+
+**Backup idea** if you'd rather use another: weekly programme status reports. An agent pulls updates, drafts the summary and flags missing ones, and the programme lead reviews before sending.
 
 ---
 
