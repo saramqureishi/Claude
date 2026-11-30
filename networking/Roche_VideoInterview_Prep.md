@@ -4,7 +4,9 @@
 **Deadline:** Monday 30 Nov 2026, 11:59 PM CET
 **Format:** One-way recording. A question appears, you get a short time to prepare, then you record. Nobody asks follow-ups, so each answer has to stand on its own.
 
-**Target:** about **90 seconds** per answer (roughly 200–230 words spoken).
+**Your assessment:** 1 section, **3 video questions**, estimated 7 minutes in total. That's roughly 2 minutes per question including reading and prep, so the answer limit is probably 1.5–2 minutes. The platform shows the exact timer before each question.
+
+**Target:** **60–90 seconds** per answer (roughly 150–200 words spoken). Finishing early is better than being cut off.
 
 ---
 
@@ -37,17 +39,21 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 
 ## 1. Tell us about yourself
 
-> "I've spent my career so far on two sides of the same problem.
+> "I'm someone who gets curious about why things are slow.
 >
-> At Pythian, I was the person sitting with clients, hearing what slowed them down. I was an SAP analytics consultant for about 15 months. I supported a migration of more than 600 calculation views to SAP HANA Cloud, and I cut ETL processing time by 28%. I joined as the youngest person on the team, and I was promoted within four months.
+> I started my career at Pythian as an SAP analytics consultant, the youngest person on the team. Sitting with clients, I noticed the hardest problems were rarely the clever ones. They were messy data, and work people repeated every single week. I loved fixing that, and I was promoted within four months doing it.
 >
-> Then I came to Brunel to do an MSc in Artificial Intelligence, because I wanted to be the person who could actually build the fix. I've built a RAG proof-of-concept on AWS Bedrock that answers questions from documents. In a group project, I used deep learning to predict respiratory infection rates in England, then opened the model up to see what it was really relying on.
+> But I kept hitting a limit. I could see where AI would help, I just couldn't build it yet. So I came to London to do an MSc in AI at Brunel.
 >
-> Now I'm starting my dissertation with researchers from Brunel and Southampton, using AI to speed up how chemicals are screened for toxicity.
+> Since then I've built a RAG proof-of-concept that answers questions from documents. And in one project, the most interesting moment wasn't the model's score. It was opening the model up and finding it relied on something nobody expected. That taught me a result is only useful if you can explain it.
 >
-> So this role feels like it was written for where I am: listening to people in Pharma Development, finding the work that wastes their time, and building AI that gives it back, safely."
+> Now my dissertation is with a research team using AI to screen chemicals for toxicity faster.
+>
+> So when I read this role, finding what slows people down in Pharma Development and building AI that fixes it safely, it felt like the job I've been working towards."
 
-**Shape:** two sides (hook) → listener at Pythian → builder at Brunel → dissertation → this role.
+**Shape:** curious about slow things (hook) → what I saw at Pythian → the limit → MSc → one surprising moment → dissertation → this role.
+**Length:** about 70–80 seconds. Only two facts from the CV: promoted in four months, and the RAG proof-of-concept.
+**Check it's true for you:** that you noticed messy, repeated work at Pythian, and that wanting to build AI is why you chose the MSc. If your real reason was different, use that instead.
 
 ---
 
