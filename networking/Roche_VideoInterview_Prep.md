@@ -215,6 +215,25 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 
 ---
 
+## 14. What are your biggest weaknesses?
+
+> "One I've had to work on is speaking up early.
+>
+> When I joined Pythian, I was the youngest person on the team, and my instinct was to stay quiet until I was completely sure. If I had a question, or I thought something wasn't quite right, I'd often try to work it out alone first. Sometimes that meant I raised things later than I should have.
+>
+> I realised that waiting didn't make me look more capable. It just meant problems surfaced later. So I changed how I prepare. Before a meeting I now write down one or two points or questions, so I always contribute, and if I'm stuck for more than a short while, I ask.
+>
+> It made a real difference. Clients started bringing me into conversations earlier, and it's part of why I got more responsibility.
+>
+> It still takes effort, but it matters even more in this role. Being an internal consultant means asking people the right questions early, before anyone builds the wrong thing."
+
+**About 75 seconds.** Only use this if it's true for you.
+
+**Backup weakness**, if the first doesn't fit:
+> "I can go too deep. When a result surprises me, like when my model relied on sulphur dioxide, I want to understand exactly why, and I can spend longer than the task needs. Now I set a time limit for digging, note the open question, and come back to it if it matters. In a role focused on delivering use cases, that balance is important."
+
+---
+
 ## Before you hit record
 
 - [ ] Choose your days for Q11 and replace the [example]
