@@ -43,7 +43,7 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 >
 > At Pythian, as an SAP analytics consultant, I supported a migration of more than 600 calculation views to SAP HANA Cloud, and checked afterwards that nothing had broken. It was detailed, careful work, and it's what got me promoted within four months.
 >
-> While I was there, I got curious about AI. I did the AWS AI Practitioner certification, learned how RAG works, and built my own proof-of-concept that answers questions from documents. The more I built, the more one question bothered me: how do you know you can trust what the AI says?
+> While I was there, I got curious about AI. I did the AWS AI Practitioner certification, learned how RAG works, and built a proof-of-concept that answers questions from documents. The more I built, the more one question bothered me: how do you know you can trust what the AI says?
 >
 > That pulled me into AI safety. I did BlueDot's AI Safety course, and my team's project in the AI Safety Collab won a Special Recognition. I wanted to go deeper and actually build safer AI, so I came to Brunel for my MSc in AI.
 >
