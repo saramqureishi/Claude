@@ -39,21 +39,21 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 
 ## 1. Tell us about yourself
 
-> "I'm someone who gets curious about why things are slow.
+> "My path into AI started with a very unglamorous job: moving data.
 >
-> I started my career at Pythian as an SAP analytics consultant, the youngest person on the team. Sitting with clients, I noticed the hardest problems were rarely the clever ones. They were messy data, and work people repeated every single week. I loved fixing that, and I was promoted within four months doing it.
+> At Pythian, as an SAP analytics consultant, I supported a migration of more than 600 calculation views to SAP HANA Cloud, and checked afterwards that nothing had broken. It was detailed, careful work, and it's what got me promoted within four months.
 >
-> But I kept hitting a limit. I could see where AI would help, I just couldn't build it yet. So I came to London to do an MSc in AI at Brunel.
+> While I was there, I got curious about AI. I did the AWS AI Practitioner certification, learned how RAG works, and built my own proof-of-concept that answers questions from documents. The more I built, the more one question bothered me: how do you know you can trust what the AI says?
 >
-> Since then I've built a RAG proof-of-concept that answers questions from documents. And in one project, the most interesting moment wasn't the model's score. It was opening the model up and finding it relied on something nobody expected. That taught me a result is only useful if you can explain it.
+> That pulled me into AI safety. I did BlueDot's AI Safety course, and my team's project in the AI Safety Collab won a Special Recognition. I wanted to go deeper and actually build safer AI, so I came to Brunel for my MSc in AI.
 >
-> Now my dissertation is with a research team using AI to screen chemicals for toxicity faster.
+> Here, I've used SHAP to open up a deep learning model and see what it really relied on, and I wrote a research proposal on using sparse autoencoders to help models know when they're unsure.
 >
-> So when I read this role, finding what slows people down in Pharma Development and building AI that fixes it safely, it felt like the job I've been working towards."
+> This role brings it all together: AI-ready data, useful AI, and AI people can trust, in a place where that really matters."
 
-**Shape:** curious about slow things (hook) → what I saw at Pythian → the limit → MSc → one surprising moment → dissertation → this role.
-**Length:** about 70–80 seconds. Only two facts from the CV: promoted in four months, and the RAG proof-of-concept.
-**Check it's true for you:** that you noticed messy, repeated work at Pythian, and that wanting to build AI is why you chose the MSc. If your real reason was different, use that instead.
+**Shape:** unglamorous start (hook) → migration and promotion → curiosity, certification, RAG → "can I trust it?" → AI safety course and award → MSc → SHAP + SAE → this role.
+**Length:** about 85–90 seconds. If you're running over, cut the SHAP/SAE sentence.
+**Say it simply if you stumble:** "sparse autoencoders" can become "a technique for looking inside a model".
 
 ---
 
