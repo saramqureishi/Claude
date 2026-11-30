@@ -250,6 +250,28 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 
 ---
 
+## 16. Tell us about an AI agent solution you built. Walk us through the design, and how you'd make it a production tool in a regulated environment.
+
+> "I'll be honest about scale: what I've built are proofs-of-concept, not production systems. But two of them together cover the core of an agent, and they taught me a lot.
+>
+> The first is a RAG assistant on AWS Bedrock. The design has three parts. First, documents are split into chunks and turned into embeddings, so the system can search them by meaning, not just keywords. Second, when a question comes in, it retrieves the most relevant chunks. Third, the model answers using only those chunks. I added an evaluation loop, a set of test questions I checked the answers against, so I wasn't just trusting that it looked right. [Optional: what it answered questions about.]
+>
+> The second is a serverless chatbot with Amazon Lex and AWS Lambda. Lex works out what the user wants, their intent, and Lambda takes an action, like looking something up. That's the agent part: understanding a request, then doing something with it.
+>
+> To make something like this a production tool at Roche, I'd add five things.
+> One: every answer shows its source, so it can be checked.
+> Two: Human-in-the-Loop. The agent drafts or suggests, and a person approves before anything is sent or saved.
+> Three: approved tools and least-privilege access. It only sees the data that user is allowed to see, and keys stay out of the code.
+> Four: audit logs of what it was asked, what it retrieved and what it answered, which fits the GxP need for traceability.
+> Five: testing as a habit. A fixed test set, re-run every time the prompt, data or model changes, with documentation so someone else can maintain it.
+>
+> The biggest lesson from building it: the hard part isn't the AI, it's getting the right information in front of it. That's why I'd spend the first weeks on the data."
+
+**About 2 minutes**, still inside 180 seconds. If time is tight, list the five production steps faster or drop the Lex paragraph.
+**Keep it true:** call them proofs-of-concept. Don't say "agent in production". If you mention the ~95% relevance from your CV, you need to know how it was measured. Otherwise say "it scored well on my test questions".
+
+---
+
 ## Before you hit record
 
 - [ ] Choose your days for Q11 and replace the [example]
