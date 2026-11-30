@@ -302,3 +302,13 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 - [ ] Water nearby. Breathe before each answer.
 
 **Afterwards:** write down every question they asked. They'll help in the next round.
+
+---
+
+## Actual questions asked (submitted ~29 Nov 2026)
+
+1. Tell us about a Gen AI or AI agent solution you built, or walk us through how you would design one from prototype to a production-ready tool. How did/might you handle messy unstructured data, evaluate the outputs were accurate, and ensure it could operate in a regulated environment?
+2. Tell us about a time you worked with people outside your field who had different levels of experience, knowledge and working styles. How did you approach this situation to ensure everyone could work together effectively? What was the outcome?
+3. Working in a corporate framework could be very different from the academic environment. What kind of support, feedback, and team setup do you need to do your best work?
+
+**For the next round:** expect deeper follow-ups on Q1 (data cleaning, evaluation method, the ~95% relevance figure) and on the Phase III AI test case.
