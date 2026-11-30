@@ -272,6 +272,24 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 
 ---
 
+## 17. Working in a company is different from university. What support and feedback would you need?
+
+> "I've actually worked in both, so I've felt the difference. At university, you mostly work alone towards a deadline and get a mark at the end. At Pythian, the work was shared, priorities changed, and the client's opinion mattered more than whether something was technically clever.
+>
+> What helped me most there, and what I'd ask for at Roche, is three things.
+>
+> First, clarity on what 'done' looks like. The role mentions concrete outcomes, like use cases going into production. If I know what success looks like for each piece of work, I can plan my hours around it, especially working part-time.
+>
+> Second, early feedback, not just final feedback. I'd rather show a rough version after a few days and hear 'this isn't quite what we need' than polish the wrong thing for three weeks. A short weekly check-in with my manager would be ideal.
+>
+> Third, someone to ask about how Roche works: which tools are approved, how GxP applies to what I'm building, and who to speak to in PSD. A buddy or a go-to person makes a huge difference in the first month.
+>
+> In return, I take feedback well. At Pythian, acting quickly on feedback is a big part of how I got promoted within four months. I don't need things to be perfect. I just need to know where I stand."
+
+**About 90 seconds.** Your strength here is that you've already worked in a company, so open with it.
+
+---
+
 ## Before you hit record
 
 - [ ] Choose your days for Q11 and replace the [example]
