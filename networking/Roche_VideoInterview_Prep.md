@@ -234,6 +234,22 @@ The first time you use an abbreviation, say it in full: "Pharma Development, or 
 
 ---
 
+## 15. If you had six months with no commitments, what would you do?
+
+> "Honestly, I think I'd end up doing a version of what I love anyway, just without deadlines.
+>
+> For the first couple of months, I'd go back home to India and spend proper time with my family. Since moving to London, time with them has always been squeezed between terms and applications, and I'd love to just be there [for example, cooking with my mum, or seeing friends I haven't seen in years].
+>
+> Then I'd pick one big question and give it the time it deserves. For me, that's AI safety. I'd build the research proposal I wrote in my MSc into a real project: using sparse autoencoders to look inside a model and help it recognise when it's unsure. I'd do it in the open, share it with the AI safety community I'm part of, and learn from their feedback.
+>
+> And somewhere in there, I'd get my French back to being properly fluent, maybe with a few weeks in France.
+>
+> I think the answer says something about me: even with total freedom, I'd want to learn something hard and build something useful. That's a big part of why this role appeals to me."
+
+**About 80 seconds.** Replace the [bracket] with something real, or drop the line. Keep the French part only if it's something you'd genuinely want to do.
+
+---
+
 ## Before you hit record
 
 - [ ] Choose your days for Q11 and replace the [example]
